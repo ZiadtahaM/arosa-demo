@@ -1,0 +1,13 @@
+{
+  "name": "arosa-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node assemble.mjs && node server.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.0",
+    "drizzle-kit": "0.31.11",
+    "drizzle-orm": "0.45.4"
+  }
+}
